@@ -1,0 +1,1 @@
+{ "name": "maven-counting-light", "private": true, "type": "module", "dependencies": { "playwright": "1.64.1" } }

@@ -1,0 +1,24 @@
+{
+ "_about": "Sound for the 114 demo. at = a timeline mark (out/timeline.json) plus or minus seconds, or a number. file = KIT:<sounds/...> or LIB:<shared library path> or a path. Other keys go straight to real-sfx mix.py.",
+ "bed": {"file": "KIT:bed_sea_waves.wav", "level_dbfs": -54, "highpass": 30, "fade_in": 0.8, "fade_out": 1.2},
+ "cues": [
+  {"at": "0",            "label": "hook: light sweep as dots gather", "file": "KIT:magical_light_sweep.wav", "role": "riser", "anchor": "start", "gain_db": -8, "max_dur": 3.2},
+  {"at": "0.25",         "label": "hook: glitter as dust gathers",    "file": "KIT:glitter.wav", "role": "chime", "anchor": "start", "gain_db": -6},
+  {"at": "right_roll+0.02", "label": "counter roll ticks 0->114",    "file": "KIT:ticking_counter.wav", "role": "click", "anchor": "start", "slice": [0.0, 1.35], "gain_db": -4, "highpass": 1500, "fade_out": 0.15},
+  {"at": "right_lands",  "label": "114 surahs lands: harp pluck",     "file": "KIT:arabian_harp_notify.wav", "role": "chime", "anchor": "arrive", "slice": [0.0, 0.9], "gain_db": -3, "fade_out": 0.4},
+  {"at": "head2-0.1",    "label": "scan swell (cut off at the twist)", "file": "KIT:reverse_cinematic_swell.wav", "role": "riser", "anchor": "start", "slice": [5.2, 4.75], "gain_db": -3, "fade_in": 0.6, "fade_out": 0.06},
+  {"at": "head2-0.05",   "label": "heading 2 air",                    "file": "KIT:whoosh_air.wav", "role": "whoosh", "gain_db": -6},
+  {"at": "scan+0.5",     "label": "scan ticks as sparks land",        "file": "KIT:ticking_counter.wav", "role": "click", "anchor": "start", "slice": [1.5, 3.15], "gain_db": -6, "highpass": 1500, "fade_out": 0.2},
+  {"at": "head3-0.55",   "label": "113 settles: soft sparkle",        "file": "KIT:sparkling_fairy_glow.wav", "role": "chime", "anchor": "arrive", "gain_db": -4},
+  {"at": "focus1",       "label": "At-Tawbah ring: dark glass hit",   "file": "KIT:glass_hit_suspense.wav", "role": "hit", "anchor": "start", "gain_db": -5, "max_dur": 3.0},
+  {"at": "head4-0.05",   "label": "heading 4 air",                    "file": "KIT:whoosh_sparkle.wav", "role": "whoosh", "gain_db": -7},
+  {"at": "focus2",       "label": "An-Naml ring: harp pluck",         "file": "KIT:arabian_harp_notify.wav", "role": "chime", "anchor": "arrive", "slice": [0.0, 0.9], "gain_db": -5, "pitch": -2, "fade_out": 0.4},
+  {"at": "pulseA",       "label": "pulse A",                          "file": "KIT:sparkle.wav", "role": "chime", "anchor": "arrive", "gain_db": -6},
+  {"at": "focus2_echo",  "label": "second basmala spark flies",       "file": "KIT:sparkle_wand.wav", "role": "whoosh", "anchor": "start", "gain_db": -5},
+  {"at": "left_flare1",  "label": "114th lands: astral hit",          "file": "KIT:magic_astral_sweep.wav", "role": "chime", "anchor": "arrive", "gain_db": -2},
+  {"at": "left_flare1",  "label": "verse rises: harp sweep",          "file": "KIT:relaxing_harp_sweep.wav", "role": "riser", "anchor": "start", "gain_db": -7, "max_dur": 5.5, "fade_out": 1.2},
+  {"at": "equal+0.02",   "label": "114 = 114: bell",                  "file": "KIT:bell_of_promise.wav", "role": "chime", "anchor": "start", "gain_db": -6, "max_dur": 3.4, "fade_out": 1.0},
+  {"at": "equal+0.07",   "label": "114 = 114: deep soft drum",        "file": "KIT:deep_drum_subtle.wav", "role": "hit", "anchor": "arrive", "gain_db": -3, "highpass": 45},
+  {"at": "end-1.05",     "label": "closing star: light sweep",        "file": "KIT:magical_light_sweep.wav", "role": "riser", "anchor": "start", "gain_db": -5, "max_dur": 2.4, "fade_out": 0.5}
+ ]
+}

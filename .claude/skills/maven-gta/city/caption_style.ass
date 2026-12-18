@@ -1,0 +1,14 @@
+[Script Info]
+Title: Coastal City
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voice,Arial,62,&H00EBF8FF,&H00EBF8FF,&H003A262C,&H900E081B,-1,0,0,0,100,100,0,0,1,7,2,2,82,82,452,1
+
+
+

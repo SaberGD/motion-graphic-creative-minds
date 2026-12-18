@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If Free Skill"
+  short_description: "Animate original stories with Blender sets and drawn actors"
+  default_prompt: "Use $what-if-free-skill to turn my premise into an animated scene with editable characters and a finished MP4."

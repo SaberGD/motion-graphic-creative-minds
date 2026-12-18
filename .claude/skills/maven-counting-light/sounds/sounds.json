@@ -1,0 +1,145 @@
+{
+ "_about": "Maven Counting Light sound kit. All real recordings from Mixkit (Mixkit Sound Effects Free License: free for commercial and personal projects, no attribution needed; do not redistribute the files on their own). cues.json refers to them as KIT:<file>.",
+ "sounds": [
+  {
+   "file": "magical_light_sweep.wav",
+   "mixkit": 2586,
+   "role": "riser",
+   "use": "hook sweep as the dots gather; closing star",
+   "dur": 4.75
+  },
+  {
+   "file": "glitter.wav",
+   "mixkit": 867,
+   "role": "chime",
+   "use": "dust gathering under the hook",
+   "dur": 2.29
+  },
+  {
+   "file": "ticking_counter.wav",
+   "mixkit": 1053,
+   "role": "click",
+   "use": "odometer roll ticks (slice 0-1.35 s or 1.5-3.15 s, highpass 1500)",
+   "dur": 6.53
+  },
+  {
+   "file": "arabian_harp_notify.wav",
+   "mixkit": 2489,
+   "role": "chime",
+   "use": "a number lands / a ring opens (slice 0-0.9 s; pitch -2 for the second use)",
+   "dur": 3.52
+  },
+  {
+   "file": "reverse_cinematic_swell.wav",
+   "mixkit": 784,
+   "role": "riser",
+   "use": "swell under the scan, cut off on the twist (slice from 5.2 s)",
+   "dur": 10.08
+  },
+  {
+   "file": "whoosh_air.wav",
+   "mixkit": 1489,
+   "role": "whoosh",
+   "use": "a new heading",
+   "dur": 2.24
+  },
+  {
+   "file": "whoosh_sparkle.wav",
+   "mixkit": 2350,
+   "role": "whoosh",
+   "use": "a new heading (brighter)",
+   "dur": 3.47
+  },
+  {
+   "file": "sparkling_fairy_glow.wav",
+   "mixkit": 870,
+   "role": "chime",
+   "use": "a count settles",
+   "dur": 3.97
+  },
+  {
+   "file": "glass_hit_suspense.wav",
+   "mixkit": 677,
+   "role": "hit",
+   "use": "the twist: the dark dot, the missing one",
+   "dur": 4.72
+  },
+  {
+   "file": "sparkle.wav",
+   "mixkit": 871,
+   "role": "chime",
+   "use": "a dot pulses",
+   "dur": 1.1
+  },
+  {
+   "file": "sparkle_wand.wav",
+   "mixkit": 3062,
+   "role": "whoosh",
+   "use": "one big spark flies",
+   "dur": 2.49
+  },
+  {
+   "file": "magic_astral_sweep.wav",
+   "mixkit": 2629,
+   "role": "chime",
+   "use": "the deciding spark lands",
+   "dur": 4.03
+  },
+  {
+   "file": "relaxing_harp_sweep.wav",
+   "mixkit": 2628,
+   "role": "riser",
+   "use": "the verse rises",
+   "dur": 6.33
+  },
+  {
+   "file": "bell_of_promise.wav",
+   "mixkit": 930,
+   "role": "chime",
+   "use": "the equality / payoff",
+   "dur": 8.01
+  },
+  {
+   "file": "deep_drum_subtle.wav",
+   "mixkit": 549,
+   "role": "hit",
+   "use": "low soft boom under the payoff (highpass 45)",
+   "dur": 4.5
+  },
+  {
+   "file": "bed_sea_waves.wav",
+   "mixkit": 1206,
+   "role": "ambience",
+   "use": "the airy bed, at -54 dBFS under the whole film (90 s)",
+   "dur": 90
+  },
+  {
+   "file": "extra/success_glockenspiel_run.wav",
+   "mixkit": 939,
+   "role": "chime",
+   "use": "bright glockenspiel run (earshot: success chime z+4.2); cheerful, use sparingly",
+   "dur": 4.69
+  },
+  {
+   "file": "extra/ratchet_click_burst.wav",
+   "mixkit": 1061,
+   "role": "click",
+   "use": "short ratchet click burst, 0.85 s (earshot z+3.0); a fast counter tick",
+   "dur": 0.85
+  },
+  {
+   "file": "extra/low_rumble_bed.wav",
+   "mixkit": 1177,
+   "role": "ambience",
+   "use": "54 s low sub rumble (earshot z+2.8); a darker bed under a sombre fact, keep very low",
+   "dur": 54.0
+  },
+  {
+   "file": "extra/reverse_cymbal_swell.wav",
+   "mixkit": 2583,
+   "role": "riser",
+   "use": "5 s reverse cymbal swell with a glassy tone (earshot z+3.6); into a reveal",
+   "dur": 5.06
+  }
+ ]
+}

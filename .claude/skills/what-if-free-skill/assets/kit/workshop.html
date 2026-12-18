@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>Last Bell • Workshop</title>
+<style>
+body{max-width:1140px;margin:3vw auto;background:#151322;color:#faf2ee;font:16px system-ui;padding:0 24px}
+header,nav,section{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:38px;letter-spacing:-1px;margin:0}h2{font-weight:500}a{color:#ffcd7c;text-decoration:none}
+canvas{width:100%;background:#393447;border-radius:10px;margin:20px 0}
+button,select{font:inherit;padding:9px 12px;border:0;border-radius:5px;color:white;background:#413851}
+button{background:#ffc777;color:#352438;cursor:pointer}label{font-size:14px;color:#c4bacc}select{margin-left:8px}
+article{width:31%;padding-bottom:16px}article img{width:100%;background:#4e455e;border-radius:6px}
+article div{display:flex;justify-content:space-between;padding:8px 0}
+</style>
+<header><h1>Last Bell</h1><a href="index.html">Open the fight timeline ↗</a></header>
+<h2>Character workshop</h2>
+<nav></nav><canvas width=1920 height=1080></canvas>
+<h2>Sets and props</h2><section></section>
+<script src="rig.js"></script><script>
+let nav=document.querySelector('nav'),groups=['school','roof','low','classroom','hall'],names=[...groups,'car','plane','bus','desk','bench','locker','bag','books']
+function menu(n,items,init){
+ let label=document.createElement('label');label.textContent=n;nav.append(label)
+ let s=document.createElement('select');label.append(s)
+ for(let v of items)s.add(new Option(v,v));s.value=init;s.onchange=paint;return s
+}
+let who=menu('Cast',Object.keys(cast),'ash'),pose=menu('Pose',Object.keys(poses),'guard'),faceMenu=menu('Face',['neutral','mad','hurt','shock','closed','smile'],'mad'),side=menu('Facing',['left','right'],'right'),env=menu('Set',[...groups,'clear'],'roof')
+for(let n of names){
+ let a=document.createElement('article');a.innerHTML='<img src="'+n+'.png"><div>'+n+'<a download href="'+n+'.blend">Blender ↓</a><a download href="'+n+'.png">PNG ↓</a></div>';document.querySelector('section').append(a)
+}
+function paint(clean=false){
+ canvas.width=1920;c.setTransform(1.5,0,0,1.5,0,0);c.lineJoin=c.lineCap='round'
+ if(clean!==true&&env.value!=='clear')set(env.value,1)
+ fighter(who.value,640,660,side.value==='left'?-1:1,1.56,poses[pose.value],faceMenu.value,1)
+}
+let btn=document.createElement('button');nav.append(btn);btn.textContent='Export actor PNG'
+btn.onclick=()=>{paint(true);let a=document.createElement('a');a.href=canvas.toDataURL();a.download=[who.value,pose.value,faceMenu.value].join('-')+'.png';a.click();paint()}
+Promise.all([...groups,'plane'].map(n=>{let im=I[n]=new Image;return new Promise(ok=>{im.onload=ok;im.src=n+'.png'})})).then(()=>paint())
+</script>
+

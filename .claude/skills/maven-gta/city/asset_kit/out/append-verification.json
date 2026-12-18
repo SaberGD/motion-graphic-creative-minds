@@ -1,0 +1,51 @@
+{
+  "appended": 17,
+  "characters": {
+    "RIG | Juno": {
+      "bones": 16,
+      "hand_moves_m": 0.127,
+      "face_controls": true
+    },
+    "RIG | Hana": {
+      "bones": 16,
+      "hand_moves_m": 0.106,
+      "face_controls": true
+    },
+    "RIG | Rami": {
+      "bones": 16,
+      "hand_moves_m": 0.13,
+      "face_controls": true
+    },
+    "RIG | Marisol": {
+      "bones": 16,
+      "hand_moves_m": 0.116,
+      "face_controls": true
+    },
+    "RIG | Maya": {
+      "bones": 16,
+      "hand_moves_m": 0.119,
+      "face_controls": true
+    },
+    "RIG | Arjun": {
+      "bones": 16,
+      "hand_moves_m": 0.129,
+      "face_controls": true
+    },
+    "RIG | Nia": {
+      "bones": 16,
+      "hand_moves_m": 0.122,
+      "face_controls": true
+    },
+    "RIG | Luis": {
+      "bones": 16,
+      "hand_moves_m": 0.111,
+      "face_controls": true
+    }
+  },
+  "sets": {
+    "SET | Pelican Boardwalk Arcade": 232,
+    "SET | Blue Current Marina Workshop": 283,
+    "SET | Vista Motel Pool Deck": 276
+  },
+  "independent_scooter_steering": true
+}

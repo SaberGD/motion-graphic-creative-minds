@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8">
+<title>Character sheet</title>
+<style>html,body{margin:0;background:#fff}svg{display:block}</style>
+<script src="kit/motion.js"></script>
+<script src="kit/character.js"></script>
+<script src="cast.js"></script>
+</head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script>
+// Which character this sheet shows: index into CAST (copy this file per character, or set ?i= when opened in a browser).
+const INDEX = Number(new URLSearchParams(location.search).get('i') || window.SHEET_INDEX || 0);
+window.__W = 1920; window.__H = 1080; window.__duration = 0;
+const P = window.PALETTE, ch = Object.assign({}, CAST[INDEX], { height: 330 });
+const exps = ['neutral', 'happy', 'sad', 'surprised', 'angry', 'thinking'];
+const poses = [['stand', 1, 0], ['stand', -1, 0], ['walk', 1, 0.25], ['point', 1, 0], ['wave', 1, 0.2], ['jump', 1, 0]];
+let g = `<rect width="1920" height="1080" fill="${P.sky}"/>`;
+g += `<text x="1880" y="70" text-anchor="end" font-family="Tahoma, Arial" font-size="46" font-weight="700" fill="${P.ink}">${ch.label || ch.name}</text>`;
+g += `<text x="40" y="70" font-family="Tahoma, Arial" font-size="26" fill="${P.ink}" opacity=".6">${ch.name} · sheet ${INDEX + 1}/${CAST.length}</text>`;
+const lbl = (x, y, t) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Tahoma, Arial" font-size="22" fill="${P.ink}" opacity=".7">${t}</text>`;
+exps.forEach((e, i) => { const x = 170 + i * 316; g += `<g transform="translate(${x},470)">${drawCharacter(ch, { expression: e })}</g>` + lbl(x, 510, e); });
+g += `<line x1="40" x2="1880" y1="545" y2="545" stroke="${P.ink}" stroke-opacity=".15" stroke-width="3"/>`;
+poses.forEach(([p, f, ph], i) => { const x = 170 + i * 316; g += `<g transform="translate(${x},990)">${drawCharacter(ch, { pose: p, facing: f, phase: ph, expression: p === 'jump' ? 'happy' : 'neutral' })}</g>` + lbl(x, 1040, p + (f < 0 ? ' (back/left)' : '')); });
+document.getElementById('s').innerHTML = g;
+</script>
+</body></html>

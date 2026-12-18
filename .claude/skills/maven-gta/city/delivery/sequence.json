@@ -1,0 +1,17 @@
+{
+  "fps": 30,
+  "seconds": 38,
+  "narration": {"hook":0.10,"address":2.94,"horn":5.05,"market":7.40,"cart":8.77,"luis":10.36,"slide":12.69,"bridge":14.97,"jump":17.25,"grab":18.72,"cake":20.05,"duck":21.55,"bounce":24.25,"candles":27.66,"freeze":28.95,"wish":29.99,"meter":32.49,"again":34.62,"record":35.89},
+  "events": {"horn":5.85,"cart_roll":9.00,"handle_break":11.78,"slide":12.81,"fruit":13.28,"gate":15.61,"leap":17.55,"wrist":19.16,"release":19.47,"duck":21.75,"canopy":24.57,"land":27.10,"blow":30.71,"phone":31.53,"timer":32.71,"reveal":36.73},
+  "shots": [
+    [0.00,"hook",36], [1.20,"bakery",24], [2.80,"label",31],
+    [3.70,"taxi",24], [5.02,"horn",36], [6.12,"taxi_exit",24],
+    [7.28,"market",22], [8.63,"cart",30], [9.47,"path",24],
+    [10.24,"luis",30], [11.36,"handle",38], [12.51,"slide",23], [13.67,"oranges",24],
+    [14.83,"bridge",23], [16.12,"rise",22], [17.12,"jump",24], [18.52,"grab",33],
+    [19.83,"fly",27], [21.38,"duck",30], [22.53,"fork",35], [24.10,"bounce",24],
+    [25.29,"flip",27], [26.52,"land",32], [27.51,"flame",37], [28.74,"freeze",24],
+    [29.80,"blow",30], [31.16,"phone",35], [32.27,"timer",43], [33.04,"relief",28],
+    [34.60,"line",35], [36.72,"outro",24]
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {"id":"ate",   "text":"The soda machine just ate your last dollar."},
+  {"id":"call",  "text":"So you call the arcade tech."},
+  {"id":"tools", "text":"Hana doesn't use tools."},
+  {"id":"kick",  "text":"One kick."},
+  {"id":"every", "text":"Every can in the machine."},
+  {"id":"one",   "text":"You only wanted one."}
+]

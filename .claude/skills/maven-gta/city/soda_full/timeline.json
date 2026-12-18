@@ -1,0 +1,19 @@
+{
+ "fps": 30,
+ "frames": 870,
+ "voice": {"file": "vo/jacob.mp3", "name": "ElevenLabs Jacob L.", "offset": 0.0},
+ "shots": [
+  [1, "slot"], [70, "press"], [142, "doors"], [193, "tools"], [286, "kick"], [319, "pour"],
+  [367, "boardwalk"], [442, "jetty"], [523, "scooter"], [576, "swim"], [628, "rami_look"],
+  [666, "hana_look"], [730, "dollar"], [778, "one"]
+ ],
+ "events": {
+  "feed": 20, "eaten": 30,
+  "press1": 76, "press2": 100, "palm": 118,
+  "doors": 150, "walk_start": 154, "walk_stop": 262, "toss": 250, "wrench_land": 267,
+  "impact": 299, "flap": 301, "gate": 302,
+  "stream_a": 362, "stream_b": 436, "garage_in": 538, "head_can": 586,
+  "rami_turn": 636, "hana_turn": 680,
+  "dollar_out": 746, "launch": 784, "catch": 808
+ }
+}

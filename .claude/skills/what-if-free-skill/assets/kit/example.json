@@ -1,0 +1,9 @@
+{
+ "duration": 4,
+ "traffic": false,
+ "actors": [{"id":"plum","dir":1,"size":1,
+  "keys":[[0,540,"idle","smile"],[1.2,540,"idle","shock"],[1.7,540,"guard","mad"],[3,540,"guard"],[4,540,"idle","smile"]]}],
+ "props":[["bag",765,515,230,1,0,4]],
+ "shots":[[0,640,360,1,630,364,1.2,"hall"],[1.2,570,280,2,550,287,2.6,"hall"],[3,640,360,1,640,360,1,"hall"]],
+ "hits":[]
+}

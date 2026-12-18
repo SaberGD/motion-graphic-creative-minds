@@ -1,0 +1,12 @@
+{
+  "_help": "What is said. One line per breath. cap = the captions, split by |; use \"\" when a quote is on screen. Then: voice.py <project> tts (draft) or record FILE (your voice).",
+  "voice": {"engine": "edge", "name": "ar-SA-HamedNeural", "rate": "+0%", "pitch": "-3Hz"},
+  "lead": 0.6,
+  "gap": 0.3,
+  "lines": [
+    {"id": "L1", "say": "في ليلةٍ ممطرة، خرجَ رجلٌ من بيته.", "cap": "في ليلةٍ ممطرة|خرج رجلٌ من بيته"},
+    {"id": "L2", "say": "فرأى بابًا مفتوحًا، والنورُ يخرجُ منه.", "cap": "فرأى بابًا مفتوحًا|والنور يخرج منه"},
+    {"id": "L3", "say": "فدخلَ، فإذا مصباحٌ معلّقٌ في السقف.", "cap": "فدخل|فإذا مصباحٌ معلّقٌ في السقف"},
+    {"id": "L4", "say": "هنا تكتبُ الجملةَ التي تريدُها على الشاشة.", "cap": "", "pause": 0.4}
+  ]
+}

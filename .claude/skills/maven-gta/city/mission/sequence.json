@@ -1,0 +1,12 @@
+{
+  "fps":30, "seconds":30,
+  "narration":{"hook":0.09,"blackout":2.64,"depot":4.22,"water":7.12,"turn":10.29,"mirrors":12.18,"climb":14.51,"radio":16.49,"time":19.40,"power":21.39,"complete":23.78,"reply":25.87,"return":27.28},
+  "events":{"blackout":3.27,"engine":4.10,"gate":6.38,"flood":8.48,"detour":10.25,"mirror":13.30,"portal":15.55,"radio":18.24,"arrival":21.02,"plug":22.09,"power":22.20,"reply":25.87,"return":27.31},
+  "shots":[
+    [0.0,"battery",33], [1.13,"depot_wide",22], [2.64,"city_dark",26], [4.03,"depot_roll",25],
+    [5.73,"gate",24], [7.04,"driver",33], [8.40,"flood",25], [10.20,"turn",25],
+    [11.54,"turn_wheel",31], [12.71,"mirror",34], [14.27,"ramp",23], [15.66,"tunnel",25],
+    [16.79,"beacon",29], [17.98,"radio",39], [19.22,"exit",23], [20.28,"arrival",26],
+    [21.28,"plug",34], [22.65,"power",23], [24.26,"resolve",30], [25.73,"dispatch",35], [27.20,"return",24]
+  ]
+}

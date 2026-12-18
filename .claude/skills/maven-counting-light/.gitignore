@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+out/
+test/
+*.zip
+# Monotype Garamond (Office font): not redistributable; scripts/doctor.py copies it from C:/Windows/Fonts
+fonts/GARA.TTF
+fonts/GARAIT.TTF

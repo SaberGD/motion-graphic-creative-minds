@@ -1,0 +1,11 @@
+{
+ "_about": "Template sound for the night-rain street and lamplit room. Swap the bed for a rain loop (LIB: or a new file in sounds/). 'at' = a timeline mark +/- seconds.",
+ "bed": {"file": "KIT:extra/wind_desolate.wav", "level_dbfs": -50, "highpass": 40, "fade_in": 0.8, "fade_out": 1.5},
+ "cues": [
+  {"at": 0.3, "label": "steps", "file": "KIT:extra/walking_on_stones.wav", "role": "foley", "anchor": "start", "slice": [1.0, 2.6], "gain_db": -12, "fade_out": 0.5},
+  {"at": "S3-0.05", "label": "dissolve inside", "file": "KIT:whoosh_wind_transition.wav", "role": "whoosh", "gain_db": -12},
+  {"at": "Q1-0.25", "label": "quote arrives", "file": "KIT:air_swell_deep.wav", "role": "riser", "anchor": "start", "gain_db": -15, "lowpass": 2000, "max_dur": 2.4, "fade_out": 0.8},
+  {"at": "card-0.1", "label": "title card", "file": "KIT:wind_swoosh_ending.wav", "role": "whoosh", "anchor": "start", "gain_db": -11},
+  {"at": "card-0.4", "label": "hum under the card", "file": "KIT:deep_wind_hum.wav", "role": "ambience", "anchor": "start", "max_dur": 3.8, "gain_db": -14, "fade_in": 0.6, "fade_out": 1.2}
+ ]
+}

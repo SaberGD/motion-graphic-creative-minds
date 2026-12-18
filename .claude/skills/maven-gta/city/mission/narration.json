@@ -1,0 +1,15 @@
+[
+  {"id":"hook", "text":"You have thirty seconds to get this battery to the relay."},
+  {"id":"blackout", "text":"The whole waterfront just went dark."},
+  {"id":"depot", "text":"Maya grabbed the depot truck. Then the security gate dropped."},
+  {"id":"water", "text":"Dispatch said take the coast road. The coast road was underwater."},
+  {"id":"turn", "text":"So she swung onto the old tram line."},
+  {"id":"mirrors", "text":"One lane. Two mirrors. About an inch to spare."},
+  {"id":"climb", "text":"She took the service tunnel straight up the hill."},
+  {"id":"radio", "text":"The relay light was still blinking. Then her radio went dead."},
+  {"id":"time", "text":"She reached the relay with one second left."},
+  {"id":"power", "text":"Battery in. Every sign on the waterfront woke up."},
+  {"id":"complete", "text":"Mission complete. Then dispatch called back."},
+  {"id":"reply", "text":"Great. Now bring the truck back."},
+  {"id":"return", "text":"Maya looked down. The road back was still underwater."}
+]

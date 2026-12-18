@@ -1,0 +1,25 @@
+// Ready-made cast (code-drawn, see toon.js). Copy the closest spec and change colours / pieces for a new person.
+export const SKIN = { a: '#f2c29b', b: '#e0a77c', c: '#c98a5e', d: '#a8714a' };export const CAST = {
+  romulus: { skin: SKIN.a, hair: { c: '#5a3420', style: 'short' }, tunic: '#c8352b', trim: '#f1c14b', seed: 1 },
+  remus: { skin: SKIN.a, hair: { c: '#5a3420', style: 'messy' }, tunic: '#3f8f4a', trim: '#f1c14b', seed: 2 },
+  king: { skin: SKIN.b, hair: { c: '#2b1d14', style: 'curly' }, beard: { c: '#2b1d14', style: 'full' }, robe: { c: '#6b2fa0', trim: '#f1c14b' }, cape: '#c8352b', crown: true, seed: 3 },
+  consulA: { skin: SKIN.a, hair: { c: '#9aa0a8', style: 'bald' }, toga: { c: '#f4efe4', trim: '#7a2a8c' }, tunic: '#efe6d6', seed: 4, age: 1 },
+  consulB: { skin: SKIN.b, hair: { c: '#3b2414', style: 'short' }, beard: { c: '#3b2414', style: 'short' }, toga: { c: '#f4efe4', trim: '#7a2a8c' }, tunic: '#efe6d6', seed: 5 },
+  consulC: { skin: SKIN.c, hair: { c: '#1f1510', style: 'curly' }, toga: { c: '#f4efe4', trim: '#7a2a8c' }, tunic: '#efe6d6', seed: 6 },
+  consulD: { skin: SKIN.a, hair: { c: '#c08a3e', style: 'wavy' }, beard: { c: '#c08a3e', style: 'stubble' }, toga: { c: '#f4efe4', trim: '#7a2a8c' }, tunic: '#efe6d6', seed: 7 },
+  hannibal: { skin: SKIN.d, hair: { c: '#1a120c', style: 'curly' }, beard: { c: '#1a120c', style: 'full' }, tunic: '#d9822b', armor: 'bronze', cape: '#5a2a7a', helmet: { c: '#c9a23a' }, seed: 8 },
+  caesar: { skin: SKIN.a, hair: { c: '#6b4a2e', style: 'short' }, toga: { c: '#f4efe4', trim: '#7a2a8c' }, tunic: '#efe6d6', wreath: '#3f9b3a', age: 1, cape: '#7a2a8c', seed: 9 },
+  legion: { skin: SKIN.b, hair: { c: '#3b2414', style: 'short' }, tunic: '#b4262b', armor: 'legion', helmet: { c: '#b8bec8', crest: '#d4202c' }, seed: 10 },
+  senA: { skin: SKIN.a, hair: { c: '#b9bdc4', style: 'bald' }, toga: { c: '#f4efe4', trim: '#b4262b' }, tunic: '#efe6d6', age: 1, seed: 11 },
+  senB: { skin: SKIN.c, hair: { c: '#2b1d14', style: 'short' }, beard: { c: '#2b1d14', style: 'short' }, toga: { c: '#f4efe4', trim: '#b4262b' }, tunic: '#efe6d6', seed: 12 },
+  senC: { skin: SKIN.b, hair: { c: '#7a5232', style: 'curly' }, toga: { c: '#f4efe4', trim: '#b4262b' }, tunic: '#efe6d6', seed: 13 },
+  senD: { skin: SKIN.a, hair: { c: '#d6d6d6', style: 'wavy' }, beard: { c: '#d6d6d6', style: 'full' }, toga: { c: '#f4efe4', trim: '#b4262b' }, tunic: '#efe6d6', seed: 14 },
+  augustus: { skin: SKIN.a, hair: { c: '#a4733e', style: 'wavy' }, toga: { c: '#f4efe4', trim: '#7a2a8c' }, tunic: '#7a2a8c', wreath: '#e8b23a', cape: '#7a2a8c', seed: 15 },
+  // generic, for any country or era
+  merchant: { skin: SKIN.c, hair: { c: '#2b1d14', style: 'short' }, beard: { c: '#2b1d14', style: 'short' }, tunic: '#2f62d0', trim: '#f1c14b', cape: '#8b5a2b', seed: 16 },
+  scholar: { skin: SKIN.b, hair: { c: '#d6d6d6', style: 'bald' }, beard: { c: '#d6d6d6', style: 'full' }, robe: { c: '#14805e', trim: '#f1c14b' }, age: 1, seed: 17 },
+  worker: { skin: SKIN.d, hair: { c: '#1a120c', style: 'messy' }, tunic: '#8a6a45', belt: '#3b2414', seed: 18 },
+  kid: { skin: SKIN.a, hair: { c: '#a4733e', style: 'curly' }, tunic: '#ec4899', trim: '#ffffff', seed: 19 },
+  sultan: { skin: SKIN.b, hair: { c: '#1f1510', style: 'short' }, beard: { c: '#1f1510', style: 'full' }, robe: { c: '#0f766e', trim: '#f1c14b' }, cape: '#b4262b', crown: true, seed: 20 },
+  guard: { skin: SKIN.c, hair: { c: '#1f1510', style: 'short' }, tunic: '#475569', armor: 'legion', helmet: { c: '#9aa3ad' }, seed: 21 },
+};

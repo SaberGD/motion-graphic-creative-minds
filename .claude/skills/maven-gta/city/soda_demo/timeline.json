@@ -1,0 +1,56 @@
+{
+ "fps": 30,
+ "frames": 300,
+ "voice": {
+  "name": "am_onyx",
+  "speed": 1.1,
+  "starts": {
+   "ate": 0.1,
+   "call": 2.48,
+   "tools": 4.04,
+   "kick": 5.66,
+   "every": 6.68,
+   "one": 8.35
+  }
+ },
+ "shots": [
+  [
+   1,
+   "press"
+  ],
+  [
+   73,
+   "doors"
+  ],
+  [
+   121,
+   "tools"
+  ],
+  [
+   169,
+   "kick"
+  ],
+  [
+   201,
+   "pour"
+  ],
+  [
+   251,
+   "one"
+  ]
+ ],
+ "events": {
+  "press1": 12,
+  "press2": 28,
+  "doors": 54,
+  "walk_start": 58,
+  "walk_stop": 152,
+  "toss": 141,
+  "wrench_land": 158,
+  "impact": 189,
+  "flap": 191,
+  "gate": 192,
+  "launch": 234,
+  "catch": 262
+ }
+}

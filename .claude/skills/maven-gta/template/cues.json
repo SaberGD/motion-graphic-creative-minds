@@ -1,0 +1,10 @@
+[
+ {
+  "f": 70,
+  "label": "button press",
+  "file": "LIB/foley/mk-1122_metal_click.wav",
+  "role": "click",
+  "slice": "first",
+  "gain_db": -2
+ }
+]

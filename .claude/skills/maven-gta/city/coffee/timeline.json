@@ -1,0 +1,15 @@
+{
+  "fps": 30,
+  "seconds": 15,
+  "shots": [
+    {"id": "hook", "start": 0.0, "lens": 34, "name": "Cold open | Cup in the air"},
+    {"id": "shop", "start": 1.4, "lens": 23, "name": "Street | One dollar for a lid"},
+    {"id": "rush", "start": 3.73, "lens": 23, "name": "Road | Low tracking push"},
+    {"id": "wheel", "start": 5.43, "lens": 25, "name": "Road | Bump at tire level"},
+    {"id": "orbit", "start": 6.83, "lens": 28, "name": "Cockpit | Airborne orbit"},
+    {"id": "catch", "start": 9.03, "lens": 27, "name": "Cockpit | Cupholder insert"},
+    {"id": "splash", "start": 11.40, "lens": 25, "name": "Cockpit | Coffee splash and punch in"},
+    {"id": "exit", "start": 13.43, "lens": 23, "name": "Waterfront | Pullback and drive away"}
+  ],
+  "events": {"impact": 6.45, "separate": 8.31, "seat": 10.43, "splash": 12.63, "drip": 13.13}
+}

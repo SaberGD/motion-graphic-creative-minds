@@ -1,0 +1,6 @@
+{
+ "lang": "en",
+ "title": "",
+ "fps": 30,
+ "voice": {"engine": "kokoro", "kokoro_voice": "am_onyx", "speed": 1.1, "gap": 0.18}
+}

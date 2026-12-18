@@ -1,0 +1,91 @@
+{
+  "format": "16:9", "fps": 30, "lang": "en", "theme": "deep",
+  "scenes": [
+    { "from": 0, "to": 1.25,
+      "world": { "depth": 0.22, "sun": { "x": 1180, "y": 290, "r": 620 }, "motes": 90 },
+      "cam": { "zoom": [[0, 1], [1.25, 1.15]], "x": 1040, "y": 480, "punch": 0 },
+      "stage": [
+        { "kind": "shoal", "x": 1530, "y": 650, "w": 500, "h": 250, "n": 38, "look": "shadow", "flee": { "t": 0.55, "x": 930, "y": 470, "dist": 560 } },
+        { "kind": "sperm", "look": "shadow", "x": [[0, 470], [1.25, 880, "out"]], "y": 455, "size": 2, "turn": [[0, -5], [1.25, 2]], "wave": 1.2 },
+        { "kind": "bubbles", "x": 300, "y": 560, "rise": 150, "emitTo": 1.2 }
+      ],
+      "hud": [
+        { "kind": "tag", "text": "Sperm whale", "from": 0.25 },
+        { "kind": "line", "words": [["The", 0.02], ["*biggest*", 0.18], ["predator", 0.58]] }
+      ] },
+    { "from": 1.25, "to": 2.25,
+      "world": { "depth": 0.42, "sun": { "x": 1520, "y": 170, "r": 420 } },
+      "cam": { "zoom": [[1.25, 1], [2.25, 1.06]], "x": 1130, "y": 650, "punch": 0.1 },
+      "stage": [
+        { "kind": "sperm", "x": [[1.25, 310], [2.25, 342, "line"]], "y": 330, "size": 3.05, "turn": -2, "wave": 0.8, "jaw": [[1.27, 3], [1.57, 28, "spring"]] },
+        { "kind": "bubbles", "x": 1560, "y": 700, "rise": 190 },
+        { "kind": "loop", "x": 1105, "y": 662, "rx": 375, "ry": 175, "from": 1.38, "dur": 0.35, "seed": 4 }
+      ],
+      "hud": [ { "kind": "line", "words": [["with", 1.05], ["*teeth*", 1.29], ["on", 1.57], ["Earth", 1.68]] } ] },
+    { "from": 2.25, "to": 4.25,
+      "world": { "depth": [[2.25, 0.12], [4.25, 1]], "motes": 110, "shaftPower": 0.14 },
+      "cam": { "zoom": [[2.25, 1], [4.25, 1.1]], "x": 800, "y": 520, "punch": 0.08 },
+      "stage": [
+        { "kind": "rain", "power": [[2.25, 0], [2.75, 1, "out"]] },
+        { "kind": "sperm", "x": 800, "y": 405, "bob": 14, "size": 1.12, "turn": [[2.25, 28], [2.8, 66, "out"]], "wave": 1.5, "bend": -0.18 },
+        { "kind": "bubbles", "x": 720, "y": 250, "rise": 330 }
+      ],
+      "hud": [
+        { "kind": "depth", "value": 2000, "start": 2.5, "dur": 1.55, "unit": "M" },
+        { "kind": "line", "words": [["Two", 2.93], ["*kilometres*", 3.13], ["down", 3.82]] }
+      ] },
+    { "from": 4.25, "to": 5.85,
+      "world": { "depth": 1, "shafts": false, "beam": { "x": 640, "w": 430 } },
+      "cam": { "zoom": [[4.25, 1], [5.85, 1.05]], "x": 640, "y": 520 },
+      "stage": [
+        { "kind": "sperm", "x": [[4.25, 520], [5.85, 650, "line"]], "y": 560, "size": 1.08, "turn": -6, "wave": 0.7 },
+        { "kind": "bubbles", "x": 700, "y": 430, "rise": 240, "from": 4.4, "emitTo": 5.3 }
+      ],
+      "hud": [
+        { "kind": "dial", "x": 1400, "y": 470, "value": 90, "start": 4.42, "top": "Up to", "bottom": "Minutes" },
+        { "kind": "line", "words": [["On", 4.2], ["a", 4.36], ["_single_", 4.4], ["_breath_", 5.12]] }
+      ] },
+    { "from": 5.85, "to": 7.25,
+      "world": { "mode": "dark", "motes": 0 },
+      "cam": { "zoom": [[5.85, 1], [7.25, 1.08]] },
+      "stage": [
+        { "kind": "sperm", "look": "radar", "x": [[5.85, 500], [7.25, 590, "line"]], "y": 540, "bob": 0, "size": 1.12, "wave": 0.9,
+          "op": [[5.85, 0], [5.92, 1, "line"], [6.17, 0.25, "line"], [6.2, 1, "line"], [6.44, 0.3, "line"], [6.47, 1, "line"], [6.66, 0.4, "line"], [6.69, 1, "line"], [6.87, 0.45, "line"], [6.9, 1, "line"], [7.05, 0.5, "line"], [7.08, 1, "line"], [7.25, 0.55, "line"]] },
+        { "kind": "sonic", "x": [[5.85, 937], [7.25, 1027, "line"]], "y": 540, "clicks": [5.92, 6.2, 6.47, 6.69, 6.9, 7.08] }
+      ],
+      "hud": [ { "kind": "line", "words": [["In", 6.12], ["total", 6.25], ["*darkness*", 6.69]] } ] },
+    { "from": 7.25, "to": 7.94,
+      "world": { "mode": "radar" }, "cam": { "x": 1250, "y": 500 },
+      "stage": [
+        { "kind": "radar", "from": 7.25 },
+        { "kind": "sperm", "look": "radar", "x": [[7.25, 330], [8.35, 500, "out"]], "y": 610, "bob": 0, "size": 0.95, "turn": -4, "wave": 1.2 },
+        { "kind": "sonic", "x": [[7.25, 702], [8.35, 872, "out"]], "y": 590, "clicks": [7.3, 7.52, 7.74, 7.92], "spread": 26, "speed": 1400, "width": 5 },
+        { "kind": "squid", "look": "radar", "x": 1440, "y": 420, "size": 0.68, "flip": true }
+      ],
+      "hud": [ { "kind": "line", "words": [["Hunts", 7.32], ["*giant*", 7.62]] } ] },
+    { "from": 7.94, "to": 8.35,
+      "world": { "mode": "radar" }, "cam": { "zoom": [[7.94, 1], [8.35, 1.1]], "x": 1250, "y": 500, "punch": 0.04 },
+      "stage": [
+        { "kind": "radar", "from": 7.25 },
+        { "kind": "sperm", "look": "radar", "x": [[7.25, 330], [8.35, 500, "out"]], "y": 610, "bob": 0, "size": 0.95, "turn": -4, "wave": 1.2 },
+        { "kind": "sonic", "x": [[7.25, 702], [8.35, 872, "out"]], "y": 590, "clicks": [7.74, 7.92, 8.08, 8.2], "spread": 26, "speed": 1400, "width": 5 },
+        { "kind": "squid", "x": 1440, "y": 420, "size": 0.68, "flip": true },
+        { "kind": "lock", "x": 1370, "y": 416, "r": 88 }
+      ],
+      "hud": [ { "kind": "line", "words": [["Hunts", 7.32], ["*giant*", 7.62], ["*squid*", 7.94]] } ] },
+    { "from": 8.35, "to": 11,
+      "world": { "depth": 0.96, "shafts": false, "beam": { "x": 420, "w": 460 } },
+      "cam": { "zoom": [[8.35, 1.07], [10.35, 1.1]], "x": 900, "y": 540, "shake": [{ "t": 8.75, "amp": 11 }] },
+      "stage": [
+        { "kind": "shock", "x": 935, "y": 530, "from": 8.75, "emitTo": 10.9 },
+        { "kind": "sperm", "x": 330, "y": 530, "size": 1.55, "turn": -2, "wave": 0.8, "bob": 8 }
+      ],
+      "hud": [
+        { "kind": "count", "value": 236, "post": "dB", "x": 1430, "y": 505, "size": 190, "start": 8.75, "dur": 1.05 },
+        { "kind": "bar", "x": 1050, "y": 575, "w": 770, "value": 0.97, "start": 8.45, "dur": 1.05 },
+        { "kind": "seal", "text": "Loudest on Earth", "x": 1430, "y": 770, "from": 10 },
+        { "kind": "line", "size": 68, "words": [["The", 8.59], ["*loudest*", 8.75], ["sound", 9.25], ["of", 9.56], ["any", 9.69], ["animal", 10.02]] },
+        { "kind": "fade", "from": 10.72, "to": 11 }
+      ] }
+  ]
+}

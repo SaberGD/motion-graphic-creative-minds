@@ -1,0 +1,15 @@
+{
+ "_about": "at = a timeline mark from out/timeline.json (+/- seconds) or a number. Run build.py <project> stills once to write the timeline. file = KIT:<sounds/...>, LIB:<shared library> or a path.",
+ "bed": {"file": "KIT:bed_sea_waves.wav", "level_dbfs": -54, "highpass": 30},
+ "cues": [
+  {"at": "0",          "label": "hook sweep",            "file": "KIT:magical_light_sweep.wav", "role": "riser", "anchor": "start", "gain_db": -8, "max_dur": 3.2},
+  {"at": "0.25",       "label": "dust glitter",          "file": "KIT:glitter.wav", "role": "chime", "anchor": "start", "gain_db": -6},
+  {"at": "head2-0.05", "label": "heading 2 air",         "file": "KIT:whoosh_air.wav", "role": "whoosh", "gain_db": -6},
+  {"at": "scan+0.5",   "label": "ticks as sparks land",  "file": "KIT:ticking_counter.wav", "role": "click", "anchor": "start", "slice": [1.5, 3.15], "gain_db": -6, "highpass": 1500, "fade_out": 0.2},
+  {"at": "head3",      "label": "both land: harp pluck", "file": "KIT:arabian_harp_notify.wav", "role": "chime", "anchor": "arrive", "slice": [0.0, 0.9], "gain_db": -3, "fade_out": 0.4},
+  {"at": "verse-0.45", "label": "verse rises",           "file": "KIT:relaxing_harp_sweep.wav", "role": "riser", "anchor": "start", "gain_db": -7, "max_dur": 5.5, "fade_out": 1.2},
+  {"at": "equal+0.02", "label": "payoff bell",           "file": "KIT:bell_of_promise.wav", "role": "chime", "anchor": "start", "gain_db": -6, "max_dur": 3.4, "fade_out": 1.0},
+  {"at": "equal+0.07", "label": "payoff low drum",       "file": "KIT:deep_drum_subtle.wav", "role": "hit", "anchor": "arrive", "gain_db": -3, "highpass": 45},
+  {"at": "end-1.05",   "label": "closing star sweep",    "file": "KIT:magical_light_sweep.wav", "role": "riser", "anchor": "start", "gain_db": -5, "max_dur": 2.4, "fade_out": 0.5}
+ ]
+}

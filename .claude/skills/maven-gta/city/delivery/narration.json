@@ -1,0 +1,21 @@
+[
+  {"id":"hook", "text":"You have twenty seconds to deliver this birthday cake."},
+  {"id":"address", "text":"The address? A boat that's already leaving."},
+  {"id":"horn", "text":"The water taxi sounded its horn. Last call."},
+  {"id":"market", "text":"Maya cut through the night market."},
+  {"id":"cart", "text":"A fruit cart rolled into the alley."},
+  {"id":"luis", "text":"Luis grabbed the handle. The handle came off."},
+  {"id":"slide", "text":"She slid under the awning. The oranges didn't."},
+  {"id":"bridge", "text":"At the canal, the drawbridge started rising."},
+  {"id":"jump", "text":"Maya jumped for the water taxi."},
+  {"id":"grab", "text":"The captain caught her wrist."},
+  {"id":"cake", "text":"The cake went straight over his head."},
+  {"id":"duck", "text":"The captain ducked. The birthday girl reached for a fork."},
+  {"id":"bounce", "text":"It hit the canopy, flipped, and landed in front of the birthday girl."},
+  {"id":"candles", "text":"The candles were still lit."},
+  {"id":"freeze", "text":"Everyone froze."},
+  {"id":"wish", "text":"The birthday girl blew them out and held up her phone."},
+  {"id":"meter", "text":"Maya checked the timer. A whole second to spare."},
+  {"id":"again", "text":"Can you do that again?"},
+  {"id":"record", "text":"I forgot to hit record."}
+]

@@ -1,0 +1,131 @@
+{
+ "_about": "Maven Islamic 2D sound kit. Real recordings from Mixkit (Mixkit Sound Effects Free License: free for commercial and personal projects, no attribution needed; do not redistribute the files on their own). Download any one again from https://assets.mixkit.co/active_storage/sfx/<id>/<id>.wav. cues.json refers to them as KIT:<file>. No musical instruments by default (see references/sound.md).",
+ "sounds": [
+  {
+   "file": "bed_desert_wind.wav",
+   "mixkit": 2495,
+   "role": "ambience",
+   "use": "the bed under every desert scene (-50 dBFS)",
+   "dur": 60.15
+  },
+  {
+   "file": "footsteps_gravel_sand.wav",
+   "mixkit": 540,
+   "role": "foley",
+   "use": "walking on sand / grit (slice 2-4.8 s, highpass 120)",
+   "dur": 17.94
+  },
+  {
+   "file": "dog_panting.wav",
+   "mixkit": 52,
+   "role": "foley",
+   "use": "a tired dog panting",
+   "dur": 3.52
+  },
+  {
+   "file": "dog_sniffing_ground.wav",
+   "mixkit": 49,
+   "role": "foley",
+   "use": "a dog sniffing or licking the ground",
+   "dur": 4.86
+  },
+  {
+   "file": "animal_drinking_water.wav",
+   "mixkit": 2242,
+   "role": "foley",
+   "use": "an animal lapping water (slice 1-4 s)",
+   "dur": 9.84
+  },
+  {
+   "file": "water_drop_cave.wav",
+   "mixkit": 3179,
+   "role": "foley",
+   "use": "water deep in a well, a drop with echo",
+   "dur": 2.0
+  },
+  {
+   "file": "water_splash.wav",
+   "mixkit": 1311,
+   "role": "foley",
+   "use": "a hand or vessel dipped in water",
+   "dur": 1.48
+  },
+  {
+   "file": "whoosh_wind_transition.wav",
+   "mixkit": 1468,
+   "role": "whoosh",
+   "use": "soft cut between shots",
+   "dur": 1.32
+  },
+  {
+   "file": "whoosh_wind_cinematic.wav",
+   "mixkit": 1471,
+   "role": "whoosh",
+   "use": "soft cut between shots",
+   "dur": 1.45
+  },
+  {
+   "file": "whoosh_wind_sweep.wav",
+   "mixkit": 2632,
+   "role": "whoosh",
+   "use": "soft cut between shots",
+   "dur": 1.16
+  },
+  {
+   "file": "air_swell_deep.wav",
+   "mixkit": 2604,
+   "role": "riser",
+   "use": "under a quote as it arrives (keep it low, lowpass 2000)",
+   "dur": 2.98
+  },
+  {
+   "file": "wind_swoosh_ending.wav",
+   "mixkit": 1482,
+   "role": "whoosh",
+   "use": "the title card",
+   "dur": 2.39
+  },
+  {
+   "file": "deep_wind_hum.wav",
+   "mixkit": 1177,
+   "role": "ambience",
+   "use": "low hum under the title card (trimmed to 20 s)",
+   "dur": 20.0
+  },
+  {
+   "file": "extra/desert_ambient_short.wav",
+   "mixkit": 2488,
+   "role": "ambience",
+   "use": "spare: a 7 s desert ambience",
+   "dur": 7.69
+  },
+  {
+   "file": "extra/sand_blowing.wav",
+   "mixkit": 2494,
+   "role": "foley",
+   "use": "spare: sand hiss in gusts",
+   "dur": 5.53
+  },
+  {
+   "file": "extra/sip_of_water.wav",
+   "mixkit": 1307,
+   "role": "foley",
+   "use": "spare: a person drinking",
+   "dur": 2.79
+  },
+  {
+   "file": "extra/wind_desolate.wav",
+   "mixkit": 2490,
+   "role": "ambience",
+   "use": "spare: a colder, emptier wind for night",
+   "dur": 13.03
+  },
+  {
+   "file": "extra/walking_on_stones.wav",
+   "mixkit": 1269,
+   "role": "foley",
+   "use": "spare: steps on stone (streets, courtyards)",
+   "dur": 15.33
+  }
+ ]
+}

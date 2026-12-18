@@ -1,0 +1,152 @@
+{
+ "_about": "Sound for 'رجلٌ سقى كلبًا'. 'at' = a timeline mark (out/timeline.json) +/- seconds. The narration (voice/voice.wav) is the base; every cue is ducked under speech (--voice-safe).",
+ "bed": {
+  "file": "KIT:bed_desert_wind.wav",
+  "level_dbfs": -46,
+  "highpass": 40,
+  "fade_in": 0.8,
+  "fade_out": 1.5
+ },
+ "cues": [
+  {
+   "at": 0.25,
+   "label": "footsteps on sand",
+   "file": "KIT:footsteps_gravel_sand.wav",
+   "role": "foley",
+   "anchor": "start",
+   "slice": [
+    2.0,
+    2.8
+   ],
+   "gain_db": -5,
+   "highpass": 120,
+   "fade_out": 0.5
+  },
+  {
+   "at": "S2-0.05",
+   "label": "cut to the well",
+   "file": "KIT:whoosh_wind_transition.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "at": "L2+0.85",
+   "label": "down in the well",
+   "file": "KIT:water_drop_cave.wav",
+   "role": "foley",
+   "anchor": "start",
+   "gain_db": -3
+  },
+  {
+   "at": "S3",
+   "label": "dog panting",
+   "file": "KIT:dog_panting.wav",
+   "role": "foley",
+   "anchor": "start",
+   "max_dur": 3.4,
+   "gain_db": -3,
+   "fade_in": 0.15,
+   "fade_out": 0.6
+  },
+  {
+   "at": "L3c2+0.4",
+   "label": "licking the earth",
+   "file": "KIT:dog_sniffing_ground.wav",
+   "role": "foley",
+   "anchor": "start",
+   "max_dur": 1.5,
+   "gain_db": -5,
+   "fade_out": 0.4
+  },
+  {
+   "at": "Q1-0.25",
+   "label": "quote 1 arrives",
+   "file": "KIT:air_swell_deep.wav",
+   "role": "riser",
+   "anchor": "start",
+   "gain_db": -11,
+   "lowpass": 2000,
+   "max_dur": 2.4,
+   "fade_out": 0.8
+  },
+  {
+   "at": "S5-0.05",
+   "label": "cut back to the well",
+   "file": "KIT:whoosh_wind_cinematic.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "at": "L5+0.55",
+   "label": "khuff dipped in water",
+   "file": "KIT:water_splash.wav",
+   "role": "foley",
+   "anchor": "start",
+   "gain_db": -5
+  },
+  {
+   "at": "S6+0.1",
+   "label": "the dog drinks",
+   "file": "KIT:animal_drinking_water.wav",
+   "role": "foley",
+   "anchor": "start",
+   "slice": [
+    1.0,
+    3.0
+   ],
+   "gain_db": -7,
+   "fade_in": 0.1,
+   "fade_out": 0.6
+  },
+  {
+   "at": "Q2-0.3",
+   "label": "quote 2 arrives",
+   "file": "KIT:air_swell_deep.wav",
+   "role": "riser",
+   "anchor": "start",
+   "gain_db": -9,
+   "lowpass": 2200,
+   "max_dur": 2.6,
+   "fade_out": 1.0
+  },
+  {
+   "at": "S7-0.1",
+   "label": "cut to night",
+   "file": "KIT:whoosh_wind_sweep.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "at": "S7+0.4",
+   "label": "dog content",
+   "file": "KIT:dog_panting.wav",
+   "role": "foley",
+   "anchor": "start",
+   "slice": [
+    0.4,
+    1.6
+   ],
+   "gain_db": -10,
+   "fade_out": 0.5
+  },
+  {
+   "at": "card-0.1",
+   "label": "title card",
+   "file": "KIT:wind_swoosh_ending.wav",
+   "role": "whoosh",
+   "anchor": "start",
+   "gain_db": -6
+  },
+  {
+   "at": "card-0.4",
+   "label": "hum under the card",
+   "file": "KIT:deep_wind_hum.wav",
+   "role": "ambience",
+   "anchor": "start",
+   "max_dur": 3.8,
+   "gain_db": -9,
+   "fade_in": 0.6,
+   "fade_out": 1.2
+  }
+ ]
+}

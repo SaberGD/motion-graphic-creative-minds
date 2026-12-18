@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><title>Cast lineup</title>
+<style>html,body{margin:0;background:#fff}svg{display:block}</style>
+<script src="kit/motion.js"></script><script src="kit/character.js"></script><script src="cast.js"></script>
+</head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script>
+window.__W = 1920; window.__H = 1080; window.__duration = 0;
+const P = window.PALETTE, n = CAST.length, gap = 1920 / (n + 1);
+let g = `<rect width="1920" height="1080" fill="${P.sky}"/><rect y="900" width="1920" height="180" fill="${P.ground}"/>`;
+for (let y = 300; y <= 900; y += 100) g += `<line x1="0" x2="1920" y1="${y}" y2="${y}" stroke="${P.ink}" stroke-opacity=".08" stroke-width="2"/>`;
+CAST.forEach((c, i) => {
+  const x = gap * (i + 1);
+  g += `<g transform="translate(${x},900)">${drawCharacter(c, { expression: 'happy' })}</g>`;
+  g += `<text x="${x}" y="980" text-anchor="middle" font-family="Tahoma, Arial" font-size="40" font-weight="700" fill="${P.ink}">${c.label || c.name}</text>`;
+  g += `<text x="${x}" y="1025" text-anchor="middle" font-family="Tahoma, Arial" font-size="22" fill="${P.ink}" opacity=".6">${c.name} · ${c.height}px</text>`;
+});
+document.getElementById('s').innerHTML = g;
+</script></body></html>

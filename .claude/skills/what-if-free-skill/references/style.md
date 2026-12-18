@@ -1,0 +1,6 @@
+# Reference study
+The weights film (i6uMvou3VYI) at 00:33–37 cuts from a frontal full figure to a coach insert and a lateral track. The gravity film (JjM6StimdM4) at 00:17–21 changes scale three times, from a falling figure to a high wide, a landing and a low-angle reaction. These are observations from sampled frames. The source project files and exact software are unknown.
+
+Use dark plum contours against softer architecture. Keep the large round head near 30% of standing height. Eyes, brows and mouth carry most of the acting. Break the silhouette with distinct clothing, hand shapes and shoe soles. Use a hard lilac shadow plane and a thin amber edge. Keep set detail behind the action, especially windows and fence lines. Sunset palette for this sequence comes from the quieter outdoor passages in the first film. Use sparing speed strokes and a few held drawings on contact. Leave the frame clear of captions in this dialogue-free scene.
+
+Original scene direction: two rooftop sparring partners, one quick and one heavy. Establish the school, ring in, exchange feints, let the heavy fighter score a knockdown. Recover, leap into a blocked clash, ring out and touch gloves. Cut on action. Follow long travel with a reaction close-up. Keep geography consistent.

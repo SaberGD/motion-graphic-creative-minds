@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><title>Scene</title>
+<style>
+  html,body{margin:0;background:#000;overflow:hidden}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  svg{position:absolute;inset:0}
+  #cap{position:absolute;left:60px;right:60px;bottom:330px;text-align:center;font:800 86px/1.25 Tahoma, Arial;
+       color:#fff;-webkit-text-stroke:10px #2B1B3D;paint-order:stroke fill;direction:rtl}
+</style>
+<script src="kit/motion.js"></script><script src="kit/character.js"></script><script src="cast.js"></script>
+</head><body>
+<div id="stage"><svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="cap"></div></div>
+<script>
+// ===== PROJECT DATA (replace per project) =====================================================
+// Word timings from analyze_audio.py (words.json) or estimated (Arabic ~2.2 w/s). Text spelling comes from the SCRIPT.
+const WORDS = [
+  { w: 'في', start: 0.4, end: 0.7 }, { w: 'يوم', start: 0.7, end: 1.1 }, { w: 'من', start: 1.1, end: 1.3 }, { w: 'الأيام', start: 1.3, end: 1.9 },
+  { w: 'قابل', start: 2.6, end: 3.0 }, { w: 'صاحبته', start: 3.0, end: 3.6 }, { w: 'في', start: 3.6, end: 3.8 }, { w: 'السوق', start: 3.8, end: 4.4 },
+];
+// Shots: one clear action each, landing on its stressed word. Camera never fully stops.
+const SHOTS = [
+  { from: 0, to: 2.4, cam: [[0, [1.0, 0, 0]], [2.4, [1.08, 0, -30]]] },      // [zoom, x, y]
+  { from: 2.4, to: 6, cam: [[2.4, [1.15, -60, -40]], [6, [1.25, -90, -60]]] },
+];
+window.__W = 1080; window.__H = 1920; window.__duration = 6;
+// =============================================================================================
+const P = window.PALETTE, [hero, friend] = CAST;
+function world(t) {
+  let g = `<rect width="1080" height="1920" fill="${P.sky}"/>`;
+  const par = (k) => -t * 12 * k;                                    // slow parallax drift
+  g += `<g transform="translate(${par(0.3)},0)">`;
+  for (let i = -1; i < 6; i++) g += `<rect x="${i * 260 + 20}" y="${820 - (i % 3) * 90}" width="200" height="${700 + (i % 3) * 90}" rx="18" fill="${P.far}"/>`;
+  g += `</g><rect y="1380" width="1080" height="540" fill="${P.ground}"/>`;
+  g += `<g transform="translate(${par(1)},0)">`;
+  for (let i = 0; i < 12; i++) g += `<ellipse cx="${i * 140}" cy="1470" rx="40" ry="8" fill="${P.ink}" opacity=".08"/>`;
+  return g + `</g>`;
+}
+function actors(t) {
+  // hero walks in, stops on "الأيام" (1.3s), turns to friend who pops in on "قابل" (2.6s)
+  const hx = M.key(t, [[0, -150], [1.4, 420]], M.ease.out);
+  const walking = t < 1.4;
+  const fIn = M.progress(t, 2.5, 2.9, M.ease.snappy);
+  const fx = M.lerp(1250, 700, fIn);
+  const sHero = M.breathe(t, 2.2, 0.012);
+  let g = `<g transform="translate(${hx},1450) scale(${sHero})">${drawCharacter(hero, {
+    pose: walking ? 'walk' : (t > 3.8 ? 'point' : 'stand'), phase: (t * 1.6) % 1, facing: 1,
+    expression: t > 2.6 ? 'surprised' : 'happy', blink: M.blink(t), talk: t < 2.4 ? M.talk(t, WORDS) : 0 })}</g>`;
+  if (fIn > 0) g += `<g transform="translate(${fx},1450)">${drawCharacter(friend, {
+    pose: t > 3 ? 'wave' : 'stand', phase: (t * 1.2) % 1, facing: -1, expression: 'happy', blink: M.blink(t, 1),
+    talk: t > 2.4 ? M.talk(t, WORDS) : 0 })}</g>`;
+  return g;
+}
+window.__seek = (t) => {
+  const shot = SHOTS.find((s) => t >= s.from && t < s.to) || SHOTS[SHOTS.length - 1];
+  const [z, cx, cy] = M.key(t, shot.cam, M.ease.inOut);
+  document.getElementById('s').innerHTML =
+    `<g transform="translate(540,960) scale(${z}) translate(${-540 + cx},${-960 + cy})">${world(t)}${actors(t)}</g>`;
+  const w = WORDS.find((x) => t >= x.start && t < x.end + 0.15);          // one word at a time, on its onset
+  document.getElementById('cap').textContent = w ? w.w : '';
+};
+window.__seek(0);
+</script></body></html>

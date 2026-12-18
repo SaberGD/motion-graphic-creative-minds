@@ -1,0 +1,5 @@
+VERSION 1
+
+4a53a9da-f1e7-5b3a-aa79-a229fca04691:Coastal City/Characters:Coastal City-Characters
+0b5048a6-1005-58f0-8767-0ec11929add2:Coastal City/Locations:Coastal City-Locations
+00d93e56-a7a8-512e-bed0-b585950adfe5:Coastal City/Props:Coastal City-Props

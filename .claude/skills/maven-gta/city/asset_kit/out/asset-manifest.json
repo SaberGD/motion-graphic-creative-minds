@@ -1,0 +1,273 @@
+{
+  "name": "Coastal City Asset Kit",
+  "scene_units": "meters",
+  "front": "-Y",
+  "up": "Z",
+  "scene_previews": {
+    "01-new-cast": "01 | New cast",
+    "02-returning-cast": "02 | Returning cast",
+    "03-props": "03 | Prop lineup",
+    "10-arcade": "10 | Pelican Boardwalk Arcade",
+    "11-marina": "11 | Blue Current Marina Workshop",
+    "12-pool": "12 | Vista Motel Pool Deck"
+  },
+  "assets": [
+    {
+      "collection": "CHAR | Juno",
+      "category": "Character",
+      "description": "Boardwalk skater in a coral jersey, knee pads and high-top shoes.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Juno",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Hana",
+      "category": "Character",
+      "description": "Arcade technician with a violet bob, round mint frames and a work vest.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Hana",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Rami",
+      "category": "Character",
+      "description": "Broad-shouldered marina mechanic in patched rust overalls.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Rami",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Marisol",
+      "category": "Character",
+      "description": "Pool attendant with a silver bob, striped visor and windbreaker.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Marisol",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Maya",
+      "category": "Character",
+      "description": "Returning courier with a braid, reflective straps and a backpack.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Maya",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Arjun",
+      "category": "Character",
+      "description": "Returning water-taxi captain with a beard, visor and brass trim.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Arjun",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Nia",
+      "category": "Character",
+      "description": "Returning party guest with curly puffs, gold hoops and a violet dress.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Nia",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "CHAR | Luis",
+      "category": "Character",
+      "description": "Returning fruit vendor with a moustache and mustard apron.",
+      "controls": [],
+      "rigs": [
+        {
+          "name": "RIG | Luis",
+          "bones": 16,
+          "facial_controls": [
+            "Blink",
+            "Mouth Open",
+            "Eye Direction"
+          ]
+        }
+      ],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "PROP | Tide Runner Cabinet",
+      "category": "Prop",
+      "description": "Playable cabinet with joystick and three button pivots.",
+      "controls": [
+        "CONTROL | Arcade button 1",
+        "CONTROL | Arcade button 2",
+        "CONTROL | Arcade button 3",
+        "CONTROL | Arcade joystick"
+      ],
+      "rigs": [],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "PROP | Tide Soda Vending Machine",
+      "category": "Prop",
+      "description": "Original soda vending prop with a hinged dispenser.",
+      "controls": [
+        "CONTROL | Soda dispensing flap"
+      ],
+      "rigs": [],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "PROP | Mint Dock Scooter",
+      "category": "Prop",
+      "description": "Vintage scooter with steering, wheels, and a seat hinge.",
+      "controls": [
+        "CONTROL | Scooter Front wheel",
+        "CONTROL | Scooter Rear wheel",
+        "CONTROL | Scooter seat hinge",
+        "CONTROL | Scooter steering"
+      ],
+      "rigs": [],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "PROP | Marina Service Cart",
+      "category": "Prop",
+      "description": "Two-level cart with caster pivots and hinged toolbox.",
+      "controls": [
+        "CONTROL | Cart caster",
+        "CONTROL | Cart caster.001",
+        "CONTROL | Cart caster.002",
+        "CONTROL | Cart caster.003",
+        "CONTROL | Toolbox lid hinge"
+      ],
+      "rigs": [],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "PROP | Striped Pool Lounger",
+      "category": "Prop",
+      "description": "Low aluminum lounger with an adjustable backrest.",
+      "controls": [
+        "CONTROL | Lounger backrest"
+      ],
+      "rigs": [],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "PROP | Pool Umbrella",
+      "category": "Prop",
+      "description": "Ten-panel fabric shade with a separate canopy pivot.",
+      "controls": [
+        "CONTROL | Umbrella canopy"
+      ],
+      "rigs": [],
+      "instanced_dependencies": []
+    },
+    {
+      "collection": "SET | Pelican Boardwalk Arcade",
+      "category": "Location",
+      "description": "Art Deco arcade front, open door pivots and furnished game room.",
+      "controls": [
+        "CONTROL | Left arcade door",
+        "CONTROL | Right arcade door"
+      ],
+      "rigs": [],
+      "instanced_dependencies": [
+        "PROP | Tide Runner Cabinet",
+        "PROP | Tide Soda Vending Machine"
+      ]
+    },
+    {
+      "collection": "SET | Blue Current Marina Workshop",
+      "category": "Location",
+      "description": "Open service bay, wheeled props, planked dock and swivel crane.",
+      "controls": [
+        "CONTROL | Dock crane hook",
+        "CONTROL | Dock crane slew"
+      ],
+      "rigs": [],
+      "instanced_dependencies": [
+        "PROP | Marina Service Cart",
+        "PROP | Mint Dock Scooter",
+        "PROP | Tide Soda Vending Machine"
+      ]
+    },
+    {
+      "collection": "SET | Vista Motel Pool Deck",
+      "category": "Location",
+      "description": "Kidney-shaped pool, balconies, stairs, loungers and movable pool props.",
+      "controls": [
+        "CONTROL | Pool rescue ring"
+      ],
+      "rigs": [],
+      "instanced_dependencies": [
+        "PROP | Pool Umbrella",
+        "PROP | Striped Pool Lounger",
+        "PROP | Tide Soda Vending Machine"
+      ]
+    }
+  ]
+}

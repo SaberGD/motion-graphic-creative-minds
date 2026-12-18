@@ -1,0 +1,245 @@
+{
+ "video": "D:/reels/github/cartoon-short-v2/coastal_city/soda_demo/out/sound/one-kick-picture.mp4",
+ "keep_audio": "auto",
+ "base_audio": [
+  {
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/soda_demo/out/sound/voice.wav",
+   "keep_level": true
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.367,
+   "label": "button press 1",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-1122_metal_click.wav",
+   "role": "click",
+   "slice": "first",
+   "gain_db": -2
+  },
+  {
+   "t": 0.9,
+   "label": "button press 2",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-1122_metal_click.wav",
+   "role": "click",
+   "slice": "first",
+   "gain_db": -4,
+   "pitch": -1
+  },
+  {
+   "t": 1.767,
+   "label": "arcade doors swing",
+   "file": "D:/reels/assets-shared/sfx/transitions/whoosh_air.wav",
+   "role": "whoosh",
+   "gain_db": -9,
+   "highpass": 300
+  },
+  {
+   "t": 2.2,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    0.17,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 2.5,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    0.78,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 2.8,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    1.3699999999999999,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 3.1,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    1.96,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 3.4,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    2.5,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 3.7,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    3.06,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 4.0,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    3.64,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 4.3,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    4.220000000000001,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 4.533,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    4.800000000000001,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 4.667,
+   "label": "wrench toss",
+   "file": "D:/reels/assets-shared/sfx/transitions/swoosh_short.wav",
+   "role": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t": 4.833,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    0.17,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 5.133,
+   "label": "hana step",
+   "file": "D:/reels/github/cartoon-short-v2/coastal_city/delivery/out/assets/mixkit-542.wav",
+   "role": "click",
+   "slice": [
+    0.78,
+    0.28
+   ],
+   "gain_db": -16,
+   "anchor": "start"
+  },
+  {
+   "t": 5.233,
+   "label": "wrench lands",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-835_metal_tool_drop.wav",
+   "role": "foley",
+   "gain_db": -2
+  },
+  {
+   "t": 6.267,
+   "label": "kick on machine",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-2980_metal_hit_factory.wav",
+   "role": "hit",
+   "gain_db": 0,
+   "layers": [
+    {
+     "dt": 0.0,
+     "file": "D:/reels/assets-shared/sfx/impacts/punch_strong.wav",
+     "role": "hit",
+     "gain_db": -7
+    }
+   ]
+  },
+  {
+   "t": 6.4,
+   "label": "cans gush",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-396_metal_objects_falling.wav",
+   "role": "foley",
+   "gain_db": -11,
+   "anchor": "start",
+   "max_dur": 2.4
+  },
+  {
+   "t": 6.533,
+   "label": "cans hit floor",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-389_can_fall_empty.wav",
+   "role": "foley",
+   "gain_db": -5
+  },
+  {
+   "t": 7.1,
+   "label": "cans pile",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-785_metal_cans_impacts.wav",
+   "role": "foley",
+   "gain_db": -9,
+   "max_dur": 1.6
+  },
+  {
+   "t": 7.7,
+   "label": "last cans roll",
+   "file": "D:/reels/assets-shared/sfx/foley/mk-399_can_fall_metal.wav",
+   "role": "foley",
+   "gain_db": -14
+  },
+  {
+   "t": 7.767,
+   "label": "hero can pops out",
+   "file": "D:/reels/assets-shared/sfx/pops/pop_hard_click.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 8.7,
+   "label": "catch",
+   "file": "D:/reels/assets-shared/sfx/impacts/slap.wav",
+   "role": "foley",
+   "gain_db": -9,
+   "highpass": 200,
+   "anchor": "peak"
+  }
+ ]
+}
